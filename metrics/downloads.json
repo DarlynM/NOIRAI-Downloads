@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-03T13:26:01.400Z",
+  "observedAt": "2026-12-04T19:43:51.088Z",
   "repository": "DarlynM/NOIRAI-Downloads",
   "definition": "GitHub installer asset download counts. Includes repeats, automated requests and internal QA; not unique people, completed installs, active users or attributable conversions.",
-  "totalInstallerDownloads": 114,
-  "previousObservedAt": "2026-12-02T09:00:41.098Z",
+  "totalInstallerDownloads": 115,
+  "previousObservedAt": "2026-12-03T13:26:01.400Z",
   "downloadsSincePrevious": 1,
   "removedAssetIds": [],
   "counterRegressions": [],
@@ -125,7 +125,7 @@
       "assetId": 768416994,
       "version": "v1.12.1",
       "name": "NOIRAI-1.12.1-Setup.exe",
-      "downloads": 11,
+      "downloads": 12,
       "bytes": 94423040
     },
     {
