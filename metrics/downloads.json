@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2027-01-01T11:19:56.020Z",
+  "observedAt": "2027-01-02T11:20:05.997Z",
   "repository": "DarlynM/NOIRAI-Downloads",
   "definition": "GitHub installer asset download counts. Includes repeats, automated requests and internal QA; not unique people, completed installs, active users or attributable conversions.",
   "totalInstallerDownloads": 121,
-  "previousObservedAt": "2026-12-31T11:20:10.385Z",
+  "previousObservedAt": "2027-01-01T11:19:56.020Z",
   "downloadsSincePrevious": 0,
   "removedAssetIds": [],
   "counterRegressions": [],
